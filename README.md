@@ -87,7 +87,7 @@ Viewer users have read-only access to employee records.
 
 ## Live Demo
 
-Deployment URL: Add your Render application URL here.
+Deployment URL: https://employee-management-system-7rl3.onrender.com
 
 ## Security and Limitations
 
